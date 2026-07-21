@@ -2,12 +2,16 @@
 <html lang="zh-CN">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="refresh" content="0; url=privacy.html">
-  <link rel="canonical" href="privacy.html">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>PetTodo Privacy Policy</title>
+  <script>
+    (() => {
+      const saved = localStorage.getItem('pettodo-language');
+      const languages = navigator.languages || [navigator.language || 'en'];
+      const language = saved || (languages.some(value => value.toLowerCase().startsWith('zh')) ? 'zh' : 'en');
+      location.replace(`./${language}/`);
+    })();
+  </script>
 </head>
-<body>
-  <p><a href="privacy.html">PetTodo 隐私政策 / Privacy Policy</a></p>
-</body>
+<body><p><a href="./zh/">中文</a> · <a href="./en/">English</a></p></body>
 </html>
